@@ -1,3 +1,35 @@
+ # Flutter/Dart/Pub
+ .dart_tool/
+ .pub-cache/
+ /.packages
+ /.flutter-plugins
+ /.flutter-plugins-dependencies
+ /.metadata
+ build/
+ ios/Flutter/Flutter.framework/
+ ios/Flutter/Flutter.podspec
+ ios/Flutter/FlutterPluginRegistrant/
+ android/.gradle/
+ android/app/*.iml
+ android/local.properties
+ android/.cxx/
+ pubspec.lock
+ 
+ # IDEs
+ .idea/
+ *.iml
+ *.ipr
+ *.iws
+ 
+ # macOS
+ .DS_Store
+ 
+ # Windows
+ Thumbs.db
+ desktop.ini
+ 
+ # Generated files
+ generated_plugin_registrant.dart
 # Miscellaneous
 *.class
 *.log
